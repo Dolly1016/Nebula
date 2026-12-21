@@ -7,7 +7,7 @@ This mod is not affiliated with Among Us or Innersloth LLC, and the content cont
 # 導入方法
 
 インストーラから導入できます。インストールに際して、Among Usを所有している必要があります。\
-ダウンロードはこちらから。 [NoS インストーラ](https://github.com/Dolly1016/Nebula/releases/download/v%2Cv3.5.2%2C110%2C1642/NebulaInstaller.exe)
+ダウンロードはこちらから。 [NoS インストーラ](https://github.com/Dolly1016/Nebula/releases/download/v%2Cv3.8.5%2C110%2C1692/NebulaInstaller.exe)
 
 [2025/05/21 追記]　最新版に対応したインストーラに更新しました。本体バージョンv16.0.5以上に対応しています。
 
